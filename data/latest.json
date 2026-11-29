@@ -1,33 +1,33 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T07:18:58.963126+00:00",
+  "generated_at": "2026-11-29T20:27:35.958685+00:00",
   "method_version": "v0.6",
-  "baseline_observations": 11,
+  "baseline_observations": 22,
   "baseline_method": "same weekday + UTC hour; fallback same UTC hour; rolling median",
   "system_state": "normal",
   "flows": {
     "internet": {
       "status": "ok",
-      "value": 97.71767732881118,
-      "display_value": "97.7",
+      "value": 98.47017154091482,
+      "display_value": "98.5",
       "provider": "CLOUDFLARE RADAR",
       "scope": "SUHTEELLINEN HTTP-AKTIIVISUUS · SAMA UTC-TUNTI = 100",
       "source_updated": null,
-      "source_index": 97.71767732881118,
-      "index": 97.71767732881118,
-      "change_pct": -2.2823226711888225,
+      "source_index": 98.47017154091482,
+      "index": 98.47017154091482,
+      "change_pct": -1.5298284590851807,
       "state": "normal"
     },
     "aviation": {
       "status": "ok",
-      "value": 5066.0,
-      "display_value": "5 066",
+      "value": 10683.0,
+      "display_value": "10 683",
       "provider": "OPENSKY NETWORK",
       "scope": "HAVAITUT ILMASSA OLEVAT ALUKSET",
-      "source_updated": "2026-11-29T07:18:51+00:00",
+      "source_updated": "2026-11-29T20:27:33+00:00",
       "source_index": null,
-      "index": 101.05725114701775,
-      "change_pct": 1.0572511470177517,
+      "index": 102.89429328196485,
+      "change_pct": 2.894293281964849,
       "state": "normal"
     },
     "freight": {
@@ -44,16 +44,16 @@
     },
     "electricity": {
       "status": "ok",
-      "value": 57380.85528145668,
+      "value": 55673.210492162565,
       "display_value": "3 VERKKOA",
       "provider": "ENERGY-CHARTS · ELEXON · ONS",
-      "scope": "SAKSA 56.7 GW · ISO-BRITANNIA 35.9 GW · BRASILIA 92.8 GW",
+      "scope": "SAKSA 57.7 GW · ISO-BRITANNIA 33.2 GW · BRASILIA 90.2 GW",
       "source_updated": "2026-11-28",
-      "source_index": 97.62266159732448,
+      "source_index": 96.8688429252178,
       "component_indices": [
         {
           "name": "SAKSA",
-          "index": 86.96301514829409
+          "index": 88.45955383384435
         },
         {
           "name": "ISO-BRITANNIA",
@@ -61,11 +61,11 @@
         },
         {
           "name": "BRASILIA",
-          "index": 106.98363339909214
+          "index": 102.75609512288068
         }
       ],
-      "index": 97.62266159732448,
-      "change_pct": -2.3773384026755195,
+      "index": 96.8688429252178,
+      "change_pct": -3.1311570747821946,
       "state": "normal"
     },
     "energy": {
