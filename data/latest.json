@@ -1,59 +1,59 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T03:44:44.075766+00:00",
+  "generated_at": "2026-12-09T20:48:24.879661+00:00",
   "method_version": "v0.6",
-  "baseline_observations": 90,
+  "baseline_observations": 26,
   "baseline_method": "same weekday + UTC hour; fallback same UTC hour; rolling median",
-  "system_state": "anomaly",
+  "system_state": "normal",
   "flows": {
     "internet": {
       "status": "ok",
-      "value": 105.587435168938,
-      "display_value": "105.6",
+      "value": 107.72113916761761,
+      "display_value": "107.7",
       "provider": "CLOUDFLARE RADAR",
       "scope": "SUHTEELLINEN HTTP-AKTIIVISUUS · SAMA UTC-TUNTI = 100",
       "source_updated": null,
-      "source_index": 105.587435168938,
-      "index": 105.587435168938,
-      "change_pct": 5.587435168938001,
+      "source_index": 107.72113916761761,
+      "index": 107.72113916761761,
+      "change_pct": 7.721139167617608,
       "state": "normal"
     },
     "aviation": {
       "status": "ok",
-      "value": 5754.0,
-      "display_value": "5 754",
+      "value": 11077.0,
+      "display_value": "11 077",
       "provider": "OPENSKY NETWORK",
       "scope": "HAVAITUT ILMASSA OLEVAT ALUKSET",
-      "source_updated": "2026-12-09T03:44:37+00:00",
+      "source_updated": "2026-12-09T20:48:19+00:00",
       "source_index": null,
-      "index": 73.16421895861149,
-      "change_pct": -26.835781041388515,
-      "state": "low_anomaly"
+      "index": 106.68914038044788,
+      "change_pct": 6.689140380447881,
+      "state": "normal"
     },
     "freight": {
       "status": "ok",
-      "value": 104.97630331753554,
-      "display_value": "105.0",
+      "value": 108.16326530612244,
+      "display_value": "108.2",
       "provider": "IMF PORTWATCH / HDX",
       "scope": "VALITTUJEN SATAMIEN 7 PV INDEKSI",
-      "source_updated": "27 Nov 2026",
-      "source_index": 104.97630331753554,
-      "index": 104.97630331753554,
-      "change_pct": 4.976303317535539,
+      "source_updated": "04 Dec 2026",
+      "source_index": 108.16326530612244,
+      "index": 108.16326530612244,
+      "change_pct": 8.16326530612244,
       "state": "normal"
     },
     "electricity": {
       "status": "ok",
-      "value": 61161.214560990724,
+      "value": 61072.907891469535,
       "display_value": "3 VERKKOA",
       "provider": "ENERGY-CHARTS · ELEXON · ONS",
-      "scope": "SAKSA 67.0 GW · ISO-BRITANNIA 38.2 GW · BRASILIA 89.5 GW",
+      "scope": "SAKSA 67.0 GW · ISO-BRITANNIA 38.0 GW · BRASILIA 89.5 GW",
       "source_updated": "2026-12-08",
-      "source_index": 100.72935473729757,
+      "source_index": 100.73268300403521,
       "component_indices": [
         {
           "name": "SAKSA",
-          "index": 101.81384422698815
+          "index": 101.83287202578879
         },
         {
           "name": "ISO-BRITANNIA",
@@ -61,11 +61,11 @@
         },
         {
           "name": "BRASILIA",
-          "index": 100.38326569091336
+          "index": 100.37445771927409
         }
       ],
-      "index": 100.72935473729757,
-      "change_pct": 0.7293547372975695,
+      "index": 100.73268300403521,
+      "change_pct": 0.7326830040352093,
       "state": "normal"
     },
     "energy": {
