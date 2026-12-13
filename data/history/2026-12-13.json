@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T13:20:36.480859+00:00",
+  "method_version": "v0.6",
+  "baseline_observations": 13,
+  "baseline_method": "same weekday + UTC hour; fallback same UTC hour; rolling median",
+  "system_state": "anomaly",
+  "flows": {
+    "internet": {
+      "status": "ok",
+      "value": 92.65152849695939,
+      "display_value": "92.7",
+      "provider": "CLOUDFLARE RADAR",
+      "scope": "SUHTEELLINEN HTTP-AKTIIVISUUS · SAMA UTC-TUNTI = 100",
+      "source_updated": null,
+      "source_index": 92.65152849695939,
+      "index": 92.65152849695939,
+      "change_pct": -7.348471503040614,
+      "state": "normal"
+    },
+    "aviation": {
+      "status": "ok",
+      "value": 7939.0,
+      "display_value": "7 939",
+      "provider": "OPENSKY NETWORK",
+      "scope": "HAVAITUT ILMASSA OLEVAT ALUKSET",
+      "source_updated": "2026-12-13T13:20:32+00:00",
+      "source_index": null,
+      "index": 72.08753291564514,
+      "change_pct": -27.91246708435486,
+      "state": "low_anomaly"
+    },
+    "freight": {
+      "status": "ok",
+      "value": 108.16326530612244,
+      "display_value": "108.2",
+      "provider": "IMF PORTWATCH / HDX",
+      "scope": "VALITTUJEN SATAMIEN 7 PV INDEKSI",
+      "source_updated": "04 Dec 2026",
+      "source_index": 108.16326530612244,
+      "index": 108.16326530612244,
+      "change_pct": 8.16326530612244,
+      "state": "normal"
+    },
+    "electricity": {
+      "status": "ok",
+      "value": 56374.83361247345,
+      "display_value": "3 VERKKOA",
+      "provider": "ENERGY-CHARTS · ELEXON · ONS",
+      "scope": "SAKSA 55.4 GW · ISO-BRITANNIA 34.1 GW · BRASILIA 95.0 GW",
+      "source_updated": "2026-12-12",
+      "source_index": 96.75016110381762,
+      "component_indices": [
+        {
+          "name": "SAKSA",
+          "index": 86.03937859611726
+        },
+        {
+          "name": "ISO-BRITANNIA",
+          "index": 100.0
+        },
+        {
+          "name": "BRASILIA",
+          "index": 105.25865722494474
+        }
+      ],
+      "index": 96.75016110381762,
+      "change_pct": -3.249838896182382,
+      "state": "normal"
+    },
+    "energy": {
+      "status": "ok",
+      "value": 100.22927680411856,
+      "display_value": "100.2",
+      "provider": "JODI OIL · JODI GAS · IMF PORTWATCH",
+      "scope": "ÖLJY 94 · KAASU JA LNG 110 · KATTAVUUS 70 %",
+      "source_updated": "2026-12-06",
+      "source_index": 100.22927680411856,
+      "components": [
+        {
+          "name": "ÖLJY",
+          "index": 93.54254954849225,
+          "weight": 40,
+          "details": [
+            {
+              "name": "ÖLJYNTUOTANTO",
+              "index": 96.85656301963205,
+              "coverage": 42,
+              "weight": 0.5
+            },
+            {
+              "name": "JALOSTAMOJEN SYÖTTÖ",
+              "index": 96.78731709206365,
+              "coverage": 41,
+              "weight": 0.3
+            },
+            {
+              "name": "ÖLJYVIENTI",
+              "index": 88.00073155859334,
+              "coverage": 41,
+              "weight": 0.2
+            }
+          ]
+        },
+        {
+          "name": "KAASU JA LNG",
+          "index": 109.89428866905233,
+          "weight": 30,
+          "details": [
+            {
+              "name": "KAASUNTUOTANTO",
+              "index": 103.91597188781216,
+              "coverage": 41,
+              "weight": 0.5,
+              "period": "2026-01"
+            },
+            {
+              "name": "PUTKIKAASU",
+              "index": 111.83082535195798,
+              "coverage": 40,
+              "weight": 0.25,
+              "period": "2026-01"
+            },
+            {
+              "name": "LNG-VIENTI",
+              "index": 120.77425056159316,
+              "coverage": 35,
+              "weight": 0.25,
+              "period": "2026-01"
+            }
+          ]
+        },
+        {
+          "name": "HORMUZ",
+          "index": 85.71428571428571,
+          "weight": 0,
+          "role": "NOPEA HÄIRIÖSIGNAALI"
+        }
+      ],
+      "coverage_pct": 70,
+      "confidence": "KESKITASO",
+      "oil_updated": "2026-09",
+      "gas_updated": "2026-01",
+      "fast_updated": "2026-12-06",
+      "temporal_profile": "HIDAS TAUSTATILA + NOPEA HÄIRIÖSIGNAALI",
+      "index": 100.22927680411856,
+      "change_pct": 0.22927680411855533,
+      "state": "normal"
+    }
+  }
+}
