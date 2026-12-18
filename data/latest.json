@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T22:00:01.489245+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T05:14:04.849439+00:00",
   "method_version": "v0.6",
-  "baseline_observations": 20,
+  "baseline_observations": 28,
   "baseline_method": "same weekday + UTC hour; fallback same UTC hour; rolling median",
   "system_state": "watch",
   "flows": {
     "internet": {
       "status": "ok",
-      "value": 102.02263625693743,
-      "display_value": "102.0",
+      "value": 103.6572781697548,
+      "display_value": "103.7",
       "provider": "CLOUDFLARE RADAR",
       "scope": "SUHTEELLINEN HTTP-AKTIIVISUUS · SAMA UTC-TUNTI = 100",
       "source_updated": null,
-      "source_index": 102.02263625693743,
-      "index": 102.02263625693743,
-      "change_pct": 2.0226362569374317,
+      "source_index": 103.6572781697548,
+      "index": 103.6572781697548,
+      "change_pct": 3.657278169754804,
       "state": "normal"
     },
     "aviation": {
       "status": "ok",
-      "value": 10560.0,
-      "display_value": "10 560",
+      "value": 5924.0,
+      "display_value": "5 924",
       "provider": "OPENSKY NETWORK",
       "scope": "HAVAITUT ILMASSA OLEVAT ALUKSET",
-      "source_updated": "2026-12-17T22:00:01+00:00",
+      "source_updated": "2026-12-18T05:14:01+00:00",
       "source_index": null,
-      "index": 111.66331817701175,
-      "change_pct": 11.663318177011746,
-      "state": "high_watch"
+      "index": 108.72717261631641,
+      "change_pct": 8.727172616316409,
+      "state": "normal"
     },
     "freight": {
       "status": "ok",
@@ -44,16 +44,16 @@
     },
     "electricity": {
       "status": "ok",
-      "value": 59086.6106983616,
+      "value": 58999.96547801848,
       "display_value": "3 VERKKOA",
       "provider": "ENERGY-CHARTS · ELEXON · ONS",
-      "scope": "SAKSA 60.2 GW · ISO-BRITANNIA 35.0 GW · BRASILIA 97.7 GW",
-      "source_updated": "2026-12-16",
-      "source_index": 100.64743192984523,
+      "scope": "SAKSA 60.6 GW · ISO-BRITANNIA 35.3 GW · BRASILIA 96.0 GW",
+      "source_updated": "2026-12-17",
+      "source_index": 101.25094578447454,
       "component_indices": [
         {
           "name": "SAKSA",
-          "index": 95.92170806979244
+          "index": 99.93381851431654
         },
         {
           "name": "ISO-BRITANNIA",
@@ -61,11 +61,11 @@
         },
         {
           "name": "BRASILIA",
-          "index": 106.28970232342851
+          "index": 103.86872093294033
         }
       ],
-      "index": 100.64743192984523,
-      "change_pct": 0.6474319298452258,
+      "index": 101.25094578447454,
+      "change_pct": 1.2509457844745384,
       "state": "normal"
     },
     "energy": {
