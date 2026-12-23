@@ -1,59 +1,59 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T13:40:45.286247+00:00",
+  "generated_at": "2026-12-23T22:52:25.738293+00:00",
   "method_version": "v0.6",
-  "baseline_observations": 15,
+  "baseline_observations": 22,
   "baseline_method": "same weekday + UTC hour; fallback same UTC hour; rolling median",
-  "system_state": "anomaly",
+  "system_state": "watch",
   "flows": {
     "internet": {
       "status": "ok",
-      "value": 98.62104927720965,
-      "display_value": "98.6",
+      "value": 95.64221417738857,
+      "display_value": "95.6",
       "provider": "CLOUDFLARE RADAR",
       "scope": "SUHTEELLINEN HTTP-AKTIIVISUUS · SAMA UTC-TUNTI = 100",
       "source_updated": null,
-      "source_index": 98.62104927720965,
-      "index": 98.62104927720965,
-      "change_pct": -1.37895072279035,
+      "source_index": 95.64221417738857,
+      "index": 95.64221417738857,
+      "change_pct": -4.357785822611433,
       "state": "normal"
     },
     "aviation": {
       "status": "ok",
-      "value": 8135.0,
-      "display_value": "8 135",
+      "value": 8083.0,
+      "display_value": "8 083",
       "provider": "OPENSKY NETWORK",
       "scope": "HAVAITUT ILMASSA OLEVAT ALUKSET",
-      "source_updated": "2026-12-23T13:40:28+00:00",
+      "source_updated": "2026-12-23T22:52:17+00:00",
       "source_index": null,
-      "index": 76.99223925799735,
-      "change_pct": -23.007760742002645,
-      "state": "low_anomaly"
+      "index": 85.47107962355926,
+      "change_pct": -14.528920376440738,
+      "state": "low_watch"
     },
     "freight": {
       "status": "ok",
-      "value": 110.3225806451613,
-      "display_value": "110.3",
+      "value": 109.32203389830511,
+      "display_value": "109.3",
       "provider": "IMF PORTWATCH / HDX",
       "scope": "VALITTUJEN SATAMIEN 7 PV INDEKSI",
-      "source_updated": "11 Dec 2026",
-      "source_index": 110.3225806451613,
-      "index": 110.3225806451613,
-      "change_pct": 10.322580645161295,
-      "state": "high_watch"
+      "source_updated": "18 Dec 2026",
+      "source_index": 109.32203389830511,
+      "index": 109.32203389830511,
+      "change_pct": 9.322033898305108,
+      "state": "normal"
     },
     "electricity": {
       "status": "ok",
-      "value": 57314.61301709393,
+      "value": 57492.59053876217,
       "display_value": "3 VERKKOA",
       "provider": "ENERGY-CHARTS · ELEXON · ONS",
-      "scope": "SAKSA 56.5 GW · ISO-BRITANNIA 35.0 GW · BRASILIA 95.1 GW",
+      "scope": "SAKSA 56.5 GW · ISO-BRITANNIA 34.1 GW · BRASILIA 98.7 GW",
       "source_updated": "2026-12-22",
-      "source_index": 99.38982840861605,
+      "source_index": 100.5982052061191,
       "component_indices": [
         {
           "name": "SAKSA",
-          "index": 95.63502670412257
+          "index": 95.63510432905235
         },
         {
           "name": "ISO-BRITANNIA",
@@ -61,11 +61,11 @@
         },
         {
           "name": "BRASILIA",
-          "index": 102.66179157712692
+          "index": 106.45188628526519
         }
       ],
-      "index": 99.38982840861605,
-      "change_pct": -0.6101715913839456,
+      "index": 100.5982052061191,
+      "change_pct": 0.5982052061191041,
       "state": "normal"
     },
     "energy": {
@@ -74,7 +74,7 @@
       "display_value": "102.7",
       "provider": "JODI OIL · JODI GAS · IMF PORTWATCH",
       "scope": "ÖLJY 98 · KAASU JA LNG 110 · KATTAVUUS 70 %",
-      "source_updated": "2026-12-13",
+      "source_updated": "2026-12-20",
       "source_index": 102.72862802765445,
       "components": [
         {
@@ -141,7 +141,7 @@
       "confidence": "KESKITASO",
       "oil_updated": "2026-10",
       "gas_updated": "2026-01",
-      "fast_updated": "2026-12-13",
+      "fast_updated": "2026-12-20",
       "temporal_profile": "HIDAS TAUSTATILA + NOPEA HÄIRIÖSIGNAALI",
       "index": 102.72862802765445,
       "change_pct": 2.7286280276544517,
