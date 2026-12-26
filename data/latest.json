@@ -1,34 +1,34 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T12:55:41.661549+00:00",
+  "generated_at": "2026-12-26T21:44:50.287586+00:00",
   "method_version": "v0.6",
-  "baseline_observations": 19,
+  "baseline_observations": 30,
   "baseline_method": "same weekday + UTC hour; fallback same UTC hour; rolling median",
-  "system_state": "watch",
+  "system_state": "normal",
   "flows": {
     "internet": {
       "status": "ok",
-      "value": 90.36633707136647,
-      "display_value": "90.4",
+      "value": 93.10818351539591,
+      "display_value": "93.1",
       "provider": "CLOUDFLARE RADAR",
       "scope": "SUHTEELLINEN HTTP-AKTIIVISUUS · SAMA UTC-TUNTI = 100",
       "source_updated": null,
-      "source_index": 90.36633707136647,
-      "index": 90.36633707136647,
-      "change_pct": -9.633662928633527,
+      "source_index": 93.10818351539591,
+      "index": 93.10818351539591,
+      "change_pct": -6.891816484604092,
       "state": "normal"
     },
     "aviation": {
       "status": "ok",
-      "value": 7600.0,
-      "display_value": "7 600",
+      "value": 9551.0,
+      "display_value": "9 551",
       "provider": "OPENSKY NETWORK",
       "scope": "HAVAITUT ILMASSA OLEVAT ALUKSET",
-      "source_updated": "2026-12-26T12:55:34+00:00",
+      "source_updated": "2026-12-26T21:44:45+00:00",
       "source_index": null,
-      "index": 82.17104551843443,
-      "change_pct": -17.828954481565574,
-      "state": "low_watch"
+      "index": 94.55499455499455,
+      "change_pct": -5.4450054450054495,
+      "state": "normal"
     },
     "freight": {
       "status": "ok",
@@ -46,7 +46,7 @@
       "status": "unavailable",
       "value": null,
       "provider": "ELECTRICITY",
-      "scope": "HTTP Error 503: Service Unavailable",
+      "scope": "The read operation timed out",
       "state": "unavailable",
       "change_pct": null
     },
