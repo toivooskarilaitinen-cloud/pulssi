@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:01:00.433733+00:00",
+  "method_version": "v0.6",
+  "baseline_observations": 17,
+  "baseline_method": "same weekday + UTC hour; fallback same UTC hour; rolling median",
+  "system_state": "watch",
+  "flows": {
+    "internet": {
+      "status": "ok",
+      "value": 94.79333465357738,
+      "display_value": "94.8",
+      "provider": "CLOUDFLARE RADAR",
+      "scope": "SUHTEELLINEN HTTP-AKTIIVISUUS · SAMA UTC-TUNTI = 100",
+      "source_updated": null,
+      "source_index": 94.79333465357738,
+      "index": 94.79333465357738,
+      "change_pct": -5.206665346422625,
+      "state": "normal"
+    },
+    "aviation": {
+      "status": "ok",
+      "value": 4575.0,
+      "display_value": "4 575",
+      "provider": "OPENSKY NETWORK",
+      "scope": "HAVAITUT ILMASSA OLEVAT ALUKSET",
+      "source_updated": "2027-01-02T06:00:55+00:00",
+      "source_index": null,
+      "index": 87.89625360230548,
+      "change_pct": -12.103746397694522,
+      "state": "low_watch"
+    },
+    "freight": {
+      "status": "ok",
+      "value": 92.25806451612902,
+      "display_value": "92.3",
+      "provider": "IMF PORTWATCH / HDX",
+      "scope": "VALITTUJEN SATAMIEN 7 PV INDEKSI",
+      "source_updated": "25 Dec 2026",
+      "source_index": 92.25806451612902,
+      "index": 92.25806451612902,
+      "change_pct": -7.741935483870975,
+      "state": "normal"
+    },
+    "electricity": {
+      "status": "unavailable",
+      "value": null,
+      "provider": "ELECTRICITY",
+      "scope": "HTTP Error 504: Gateway Time-out",
+      "state": "unavailable",
+      "change_pct": null
+    },
+    "energy": {
+      "status": "unavailable",
+      "value": null,
+      "provider": "ENERGY",
+      "scope": "HTTP Error 404: Not Found",
+      "state": "unavailable",
+      "change_pct": null
+    }
+  }
+}
